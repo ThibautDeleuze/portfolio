@@ -1,0 +1,48 @@
+/* Version E de la maquette Figma : 1280 px de large, marges de 40, colonnes de 560, 340 et 260. */
+:root{--fond:#f4f1ea;--encre:#0b0b0b;--marge:40px;--ecart:20px}
+*{box-sizing:border-box;margin:0}
+html{background:var(--fond);-webkit-text-size-adjust:100%}
+body{max-width:1520px;margin:0 auto;padding:24px var(--marge) 32px;color:var(--encre);font:400 16px/1.4 "Hedvig Letters Sans","Helvetica Neue",Arial,sans-serif;letter-spacing:-.0085em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--encre);outline-offset:4px}
+.passer{position:absolute;left:20px;top:-60px;z-index:2;padding:10px 16px;background:var(--encre);color:var(--fond);font-size:15px}.passer:focus{top:12px}
+
+/* le nom occupe toujours toute la largeur */
+header{container-type:inline-size;margin-bottom:20px}
+.logotype,.mail{font:400 22px/1.2 "Hedvig Letters Serif",Georgia,serif;letter-spacing:0;text-transform:uppercase;white-space:nowrap}
+.logotype{font-size:11.06cqw;letter-spacing:-.02em}
+
+/* photos alignées en bas, textes alignés dessous */
+.projets{display:grid;grid-template-columns:560fr 340fr 260fr;grid-template-rows:auto auto;column-gap:var(--ecart);row-gap:20px}
+article{position:relative;display:grid;grid-row:span 2;grid-template-rows:subgrid}
+img{display:block;align-self:end;width:100%;height:auto;background:#ddd8cc}
+article>div{max-width:460px}
+h2{margin-bottom:6px;font-size:32px;font-weight:400;line-height:1.15;letter-spacing:-.02em}
+p{text-wrap:pretty}
+/* toute la carte est cliquable, le lien reste le titre */
+h2 a::after{content:"";position:absolute;inset:0}
+article:hover h2 a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.14em}
+h2 a:focus-visible{outline:0}h2 a:focus-visible::after{outline:2px solid var(--encre);outline-offset:6px}
+
+/* e-mail : un clic copie l'adresse */
+footer{margin-top:41px}
+.mail{min-height:48px;margin-left:-12px;padding:8px 12px;border:0;background:none;color:inherit;cursor:pointer}
+.textes{display:grid;text-align:left}.textes span{grid-area:1/1;transition:opacity .2s}.adresse{user-select:text;-webkit-user-select:text}
+.copie,.ok .adresse{opacity:0}.ok .copie{opacity:1}
+.mail:hover .adresse{text-decoration:underline;text-underline-offset:.25em}
+.annonce{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* tablette : colonnes un peu plus égales pour garder des textes lisibles */
+@media(max-width:1000px){:root{--marge:28px;--ecart:16px}.projets{grid-template-columns:5fr 4fr 3.4fr}h2{font-size:26px}body{font-size:15px}}
+
+/* mobile : nom sur deux lignes, une colonne, le texte puis sa photo, de plus en plus étroite */
+@media(max-width:640px){
+  :root{--marge:20px}
+  body{padding-top:28px;padding-bottom:20px;font-size:17px}header{margin-bottom:36px}
+  .logotype{font-size:22.4cqw;line-height:.92}.logotype span{display:block;width:max-content}
+  .projets{grid-template-columns:1fr;grid-template-rows:none;row-gap:56px}
+  article{grid-row:auto;grid-template-rows:auto auto;gap:18px}article img{order:1}
+  article:nth-child(2) img{width:82%}article:nth-child(3) img{width:64%}
+  h2{font-size:34px}footer{margin-top:36px}.mail{font-size:17px}
+}
+@media(max-width:350px){.mail{font-size:15px}}

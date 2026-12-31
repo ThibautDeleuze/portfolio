@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thibaut Deleuze, product designer</title>
+<meta name="description" content="Portfolio de Thibaut Deleuze, product designer. Trois sites conçus et codés : Tantième, Bonne Entente et Rémanence.">
+<meta name="theme-color" content="#f4f1ea">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Thibaut Deleuze, product designer">
+<meta property="og:description" content="Trois sites conçus et codés : Tantième, Bonne Entente et Rémanence.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 0h32v32H0z'/%3E%3Cpath d='M7 8h18v5h-1.500c-.4-2-1.200-3-3-3H17.500v12.500c0 1 .6 1.500 2.500 1.500v1h-8v-1c1.900 0 2.500-.5 2.500-1.500V10h-3c-1.800 0-2.600 1-3 3H7z' fill='%23f4f1ea'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Sans&family=Hedvig+Letters+Serif&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="passer" href="#projets">Aller aux projets</a>
+
+<header>
+  <h1 class="logotype"><a href="./"><span>Thibaut</span> <span>Deleuze</span></a></h1>
+</header>
+
+<main>
+  <div class="projets" id="projets">
+    <article>
+      <img src="images/tantieme-920.webp" srcset="images/tantieme-460.webp 460w, images/tantieme-920.webp 920w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1520px) 47vw, 672px" width="920" height="1636" alt="Deux collègues sourient devant un ordinateur portable." fetchpriority="high">
+      <div>
+        <h2><a href="tantieme/">Tantième</a></h2>
+        <p>Page vitrine d’une plateforme fictive d’épargne salariale. 420 points montrent comment une prime se partage entre les salariés, puis entre leurs placements.</p>
+      </div>
+    </article>
+
+    <article>
+      <img src="images/bonne-entente-920.webp" srcset="images/bonne-entente-460.webp 460w, images/bonne-entente-920.webp 920w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1520px) 29vw, 408px" width="920" height="1636" alt="Une femme en veste rose tend l’index vers un curseur bleu." loading="lazy">
+      <div>
+        <h2><a href="bonne-entente/">Bonne Entente</a></h2>
+        <p>Site d’un cabinet fictif qui aide les équipes et leurs agents IA à mieux travailler ensemble. Une main et un curseur se cherchent au fil du défilement.</p>
+      </div>
+    </article>
+
+    <article>
+      <img src="images/remanence-920.webp" srcset="images/remanence-460.webp 460w, images/remanence-920.webp 920w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1520px) 22vw, 312px" width="920" height="1636" alt="Une manipulatrice radio en blouse rouge devant l’ouverture d’une IRM." loading="lazy">
+      <div>
+        <h2><a href="remanence/">Rémanence</a></h2>
+        <p>Site d’un distributeur européen fictif d’IRM. La machine s’ouvre au fil du défilement et montre l’aimant, l’antenne, puis un cerveau qui s’allume.</p>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <button class="mail" type="button" data-mail="deleuzethibaut@gmail.com" aria-label="Copier l’adresse deleuzethibaut@gmail.com">
+    <span class="textes"><span class="adresse">deleuzethibaut@gmail.com</span><span class="copie" aria-hidden="true">Adresse copiée</span></span>
+  </button>
+  <span class="annonce" role="status"></span>
+</footer>
+
+<script>
+const mail=document.querySelector('.mail'),annonce=document.querySelector('.annonce');let retour;
+mail.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(mail.dataset.mail)}
+  catch{ // copie refusée par le navigateur : l'adresse est sélectionnée, prête à copier
+    getSelection().selectAllChildren(mail.querySelector('.adresse'));return}
+  mail.classList.add('ok');annonce.textContent='Adresse copiée';
+  clearTimeout(retour);retour=setTimeout(()=>{mail.classList.remove('ok');annonce.textContent=''},2000);
+});
+</script>
+</body>
+</html>

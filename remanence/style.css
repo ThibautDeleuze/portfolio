@@ -1,0 +1,60 @@
+:root{--fond:#050505;--encre:#f1efe6;--doux:#a5a29a;--texte:#b4b1a9;--voile:rgba(255,255,255,.14);--voile2:rgba(255,255,255,.22);--filet:#33322f;--cinabre:#e81a24;--bord:#77746c;--champ:#151514;--invite:#8f8c84;--marge:clamp(20px,4.4vw,72px)}
+/* sections blanches : mêmes règles, couleurs inversées */
+.clair{--fond:#fff;--encre:#0a0a0a;--doux:#66635c;--texte:#55534d;--voile:rgba(10,10,10,.07);--voile2:rgba(10,10,10,.13);--filet:#d9d7d0;--cinabre:#d9101e;--bord:#85827a;--champ:#fff;--invite:#706d66;color:var(--encre)}section.clair,footer.clair{background:var(--fond)}
+*,*::before,*::after{box-sizing:border-box}*{margin:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.45 "Instrument Sans","Helvetica Neue",sans-serif;letter-spacing:-.006em;color:var(--encre);background:var(--fond);-webkit-font-smoothing:antialiased}
+h1,h2{font-weight:400;letter-spacing:-.028em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(44px,5.1vw,78px);line-height:1.04}h2{font-size:clamp(33px,3.3vw,50px)}h3{font-size:21px;font-weight:400;letter-spacing:-.02em}
+p{text-wrap:pretty}a{color:inherit;text-underline-offset:.2em}canvas{display:block}
+:focus-visible{outline:3px solid var(--cinabre);outline-offset:3px;border-radius:4px}
+.passer{position:fixed;left:12px;top:-80px;z-index:9;background:var(--encre);color:var(--fond);padding:10px 16px}.passer:focus{top:12px}
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:36px;padding:16px var(--marge)}
+header::before{content:"";position:absolute;inset:0 0 -26px;z-index:-1;background:linear-gradient(var(--fond) 45%,transparent);pointer-events:none}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none;line-height:1}.marque svg,.signature svg{fill:none;stroke:var(--cinabre);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;overflow:visible}.barreau{stroke-width:5.5}.marque svg{width:44px}
+.marque b,.signature b{font-family:"Great Vibes",cursive;font-weight:400;-webkit-text-stroke:.016em currentColor;white-space:nowrap}.marque b{font-size:35px;padding:5px 6px 0 0}
+nav{display:flex;gap:26px;margin-right:auto;font-size:15px}nav a{text-decoration:none;padding:8px 0}nav a:hover{text-decoration:underline}
+.bouton{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 22px;border:0;border-radius:99px;font:400 16px/1 "Instrument Sans","Helvetica Neue",sans-serif;letter-spacing:-.006em;background:var(--voile);color:var(--encre);text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.bouton:hover{background:var(--voile2)}header .bouton{height:42px;padding:0 18px;font-size:15px}
+.plein,header .bouton{background:var(--encre);color:var(--fond)}.plein:hover,header .bouton:hover{background:var(--cinabre);color:#fff}
+.voyage{position:relative}
+.decor{position:absolute;inset:0}
+#scene{position:sticky;top:0;width:100%;height:100vh;height:100lvh;opacity:0;transition:opacity .4s}.pret #scene{opacity:1}.cadre{-webkit-mask-image:linear-gradient(90deg,#000 46%,transparent 61%);mask-image:linear-gradient(90deg,#000 46%,transparent 61%)}
+.etape{position:relative;height:190vh;padding:0 var(--marge)}
+.etape .texte{position:sticky;top:0;min-height:100vh;width:min(37%,520px);display:flex;flex-direction:column;justify-content:center;gap:20px;padding:90px 0 40px}
+.etape.droite .texte{margin-left:auto}
+.accueil{height:100vh}.accueil .texte{width:min(41%,620px);gap:26px}.accueil p{font-size:clamp(17px,1.4vw,21px);max-width:27em}.fin{height:150vh}
+.fait{border-top:1px solid var(--filet);padding-top:16px;margin-top:6px}.fait b{font-weight:500}
+.note{font-size:14.5px;color:var(--doux)}
+.etape p,.rdv>div>p{color:var(--texte)}.etape .fait b,.calcul b{color:var(--encre)}
+.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#signal{width:100%;height:90px;margin-top:6px}
+.calcul{margin-top:6px}.calcul b{display:block;font-size:30px;margin-bottom:6px;letter-spacing:-.025em;font-weight:400;font-variant-numeric:tabular-nums}.calcul p{font-size:15px}
+.fiche,.trajet,.questions,.rdv{padding:clamp(80px,10vw,150px) var(--marge)}
+.fiche{display:grid;grid-template-columns:1fr 1.7fr;gap:40px 6vw}
+.fiche dl div{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:17px 0;border-top:1px solid var(--filet)}.fiche dl div:last-child{border-bottom:1px solid var(--filet)}
+.fiche dt{color:var(--doux)}.fiche dd{font-size:clamp(19px,1.8vw,26px);font-weight:400;letter-spacing:-.025em;text-align:right}.fiche .note{grid-column:2;max-width:46em}
+.trajet h2 span{color:var(--cinabre)}
+.trajet ol{list-style:none;padding:0;margin-top:clamp(56px,7vw,100px);display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.trajet li{position:relative;padding:34px 32px 0 0;border-top:2px solid var(--filet)}.trajet li::before{content:"";position:absolute;left:0;top:-8px;width:14px;height:14px;border-radius:50%;background:var(--cinabre)}.trajet li p{margin-top:10px;color:var(--texte);font-size:16px}
+.questions{display:grid;grid-template-columns:1fr 1.7fr;gap:40px 6vw;align-items:start}.questions h2{font-size:clamp(30px,2.9vw,44px)}
+details{border-top:1px solid var(--filet)}details:last-child{border-bottom:1px solid var(--filet)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:20px;font-weight:400;letter-spacing:-.02em}summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:15px;height:15px;margin-top:8px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat}details[open] summary::after{background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
+details p{max-width:42em;padding-bottom:20px;color:var(--texte)}
+.rdv{display:grid;grid-template-columns:1fr 1fr;gap:40px 6vw;align-items:end}.rdv h2{font-size:clamp(42px,6vw,88px);line-height:1.02}.rdv>div>p{max-width:32em}
+form{margin-top:26px}label{display:block;font-size:15px;margin-bottom:10px}form div{display:flex;gap:10px}input{flex:1;height:50px;font:400 16px "Instrument Sans","Helvetica Neue",sans-serif;color:inherit;padding:0 22px;border:1px solid var(--bord);border-radius:99px;background:var(--champ)}input::placeholder{color:var(--invite)}#reponse{min-height:1.6em;margin-top:10px;font-size:15px}
+footer{display:grid;grid-template-columns:auto 1fr;gap:40px 8vw;align-items:end;padding:clamp(56px,7vw,100px) var(--marge) 44px;font-size:14.5px;color:var(--doux)}footer p{max-width:44em;justify-self:end}
+.signature{display:grid;justify-items:center;color:var(--encre);line-height:1}.signature svg{width:clamp(120px,12vw,170px)}.signature b{font-size:clamp(64px,7vw,104px);margin-top:22px;padding:0 .08em}.signature span{font-size:15px;margin-top:14px;color:var(--doux)}
+.sans3d .decor{display:none}.sans3d .etape{height:auto}.sans3d .etape .texte{position:static;min-height:0;padding:70px 0}.sans3d .accueil .texte{padding-top:150px}.sans3d #signal{display:none}
+@media(max-width:1000px){.trajet ol{grid-template-columns:1fr 1fr;row-gap:56px}nav{display:none}.marque{margin-right:auto}}
+@media(max-width:819px){
+  .cadre{-webkit-mask-image:linear-gradient(#000 calc(var(--bas,61%) - 100px),transparent calc(var(--bas,61%) - 6px));mask-image:linear-gradient(#000 calc(var(--bas,61%) - 100px),transparent calc(var(--bas,61%) - 6px))}.marque b{font-size:31px}.marque svg{width:38px}.marque{gap:8px}
+  body{font-size:16px}header{padding:12px 20px}
+  .etape{height:175vh}.accueil{height:100vh;height:100svh}.fin{height:140vh}
+  .etape .texte,.accueil .texte{width:auto;max-width:560px;margin:0!important;justify-content:flex-end;gap:13px;min-height:100svh;padding:0 0 30px}.accueil .texte{gap:16px}
+  h1{font-size:42px}h2{font-size:31px}.fait{padding-top:12px;margin-top:2px}#signal{height:62px}.calcul p{font-size:14px}
+  .fiche,.questions,.rdv{grid-template-columns:1fr}.fiche .note{grid-column:1}.fiche dl div{gap:16px}
+}
+@media(max-width:560px){.trajet ol{grid-template-columns:1fr;row-gap:0;border-left:2px solid var(--filet)}.trajet li{border:0;padding:0 0 38px 26px}.trajet li::before{left:-8px;top:8px}form div{flex-direction:column}input{flex:none}footer{grid-template-columns:1fr;gap:34px}footer p{justify-self:start}.signature{justify-self:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

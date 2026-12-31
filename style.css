@@ -30,19 +30,19 @@ footer{margin-top:41px}
 .textes{display:grid;text-align:left}.textes span{grid-area:1/1;transition:opacity .2s}.adresse{user-select:text;-webkit-user-select:text}
 .copie,.ok .adresse{opacity:0}.ok .copie{opacity:1}
 .mail:hover .adresse{text-decoration:underline;text-underline-offset:.25em}
+.mention{max-width:560px;margin:0 0 28px;text-wrap:pretty}
 .annonce{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
 /* tablette : colonnes un peu plus égales pour garder des textes lisibles */
 @media(max-width:1000px){:root{--marge:28px;--ecart:16px}.projets{grid-template-columns:5fr 4fr 3.4fr}h2{font-size:26px}body{font-size:15px}}
 
-/* mobile : nom sur deux lignes, une colonne, le texte puis sa photo, de plus en plus étroite */
+/* mobile : nom sur deux lignes, une colonne, le texte puis sa photo en pleine largeur */
 @media(max-width:640px){
   :root{--marge:20px}
   body{padding-top:28px;padding-bottom:20px;font-size:17px}header{margin-bottom:36px}
   .logotype{font-size:22.4cqw;line-height:.92}.logotype span{display:block;width:max-content}
   .projets{grid-template-columns:1fr;grid-template-rows:none;row-gap:56px}
   article{grid-row:auto;grid-template-rows:auto auto;gap:18px}article img{order:1}
-  article:nth-child(2) img{width:82%}article:nth-child(3) img{width:64%}
   h2{font-size:34px}footer{margin-top:36px}.mail{font-size:17px}
 }
 @media(max-width:350px){.mail{font-size:15px}}

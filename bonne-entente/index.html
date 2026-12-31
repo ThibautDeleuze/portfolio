@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bonne Entente, conseil en relations humains-agents</title>
+<meta name="description" content="Bonne Entente aide vos équipes et vos agents IA à se comprendre, à se répartir le travail et à se faire confiance.">
+<meta name="theme-color" content="#1410a8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='14' cy='20' r='13' fill='%23ff8cc6'/%3E%3Ccircle cx='26' cy='20' r='13' fill='%231f6bff'/%3E%3Cpath d='M20 8.500a13 13 0 0 1 0 23 13 13 0 0 1 0-23' fill='%23d2f000'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Schibsted+Grotesk:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css?m13">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<nav class="pill" aria-label="Sections">
+  <a href="#accueil">Accueil</a><a href="#constat">Le constat</a><a href="#idee">L’idée</a><a href="#methode">La méthode</a><a href="#essai">L’essai</a><a href="#offres">Les offres</a><a href="#questions">Questions</a>
+</nav>
+
+<main id="contenu">
+
+<section class="hero" id="accueil">
+  <div class="stage">
+    <canvas id="cHero" role="img" aria-label="Une main rose et un curseur bleu s’avancent l’un vers l’autre. Leurs pointes se touchent et une étincelle remplit l’écran."></canvas>
+    <div class="hero-txt"><h1 aria-label="Bonne Entente"><span class="etire" aria-hidden="true">Bonne</span><span class="etire" aria-hidden="true">Entente</span></h1>
+    <p class="lead">Vos équipes travaillent maintenant avec des agents IA. Personne ne leur a appris à se comprendre. C’est notre métier.</p></div>
+  </div>
+</section>
+
+<section class="constat" id="constat">
+  <div class="stage">
+    <canvas id="cFil" role="img" aria-label="Une main rose rebondit d’un bloc à l’autre, de 9 h à 17 h."></canvas>
+    <h2>Une consigne floue.<br>Toute une journée.</h2>
+    <ol class="heures">
+      <li><b>9&nbsp;h</b><p>«&nbsp;Fais-moi un point sur le client.&nbsp;» L’agent devine le reste.</p></li>
+      <li><b>11&nbsp;h</b><p>Douze pages arrivent. Personne ne sait laquelle est juste.</p></li>
+      <li><b>17&nbsp;h</b><p>L’équipe refait tout à la main, puis conclut que l’IA ne marche pas.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="idee dents" id="idee">
+  <div class="idee-pin"><div class="stage"><canvas id="cIdee" role="img" aria-label="Une main et un curseur au bout de longs bras ondulent l’un vers l’autre et se touchent."></canvas><h2 id="phrase">Une relation, ça se travaille.</h2></div></div>
+  <p class="mots grand">Nous ne vendons ni logiciel ni agent. Nous nous asseyons avec vos équipes, nous écoutons ce qui coince, et nous réglons la seule chose que personne ne regarde&nbsp;: la façon dont vous vous parlez.</p>
+</section>
+
+<section class="methode" id="methode">
+  <div class="stage">
+    <canvas id="cTable" role="img" aria-label="Trois mains et trois flèches de curseur, dressés sur de longs bras, discutent autour d’une table."></canvas>
+    <div class="pan titre" data-p="0"><h2><span style="white-space:nowrap">Mettez-vous</span> à&nbsp;table</h2><p>Trois conversations à avoir, dans l’ordre.</p></div>
+    <div class="pan" data-p="1"><h3>Se parler clairement</h3><p>Un bon brief tient en trois points&nbsp;: le but, la limite, et quoi faire en cas de doute. Vos équipes l’apprennent sur leurs vrais dossiers.</p><p><b>Vous gardez&nbsp;:</b> vos dix consignes les plus utiles, réécrites.</p></div>
+    <div class="pan" data-p="2"><h3>Savoir qui décide</h3><p>L’agent prépare, trie, propose. Une personne tranche et signe. On l’écrit noir sur blanc, tâche par tâche.</p><p><b>Vous gardez&nbsp;:</b> une carte des rôles, lisible par tous.</p></div>
+    <div class="pan" data-p="3"><h3>Se faire confiance, preuves à l’appui</h3><p>Un agent fiable dit quand il doute. Une équipe sereine sait quoi vérifier, et quoi laisser passer.</p><p><b>Vous gardez&nbsp;:</b> un rituel de relecture de quinze minutes.</p></div>
+  </div>
+</section>
+
+<section class="essai dents" id="essai">
+  <h2>Dites-le autrement</h2>
+  <p class="intro">Choisissez une phrase entendue au bureau. Voyez ce que l’agent comprend, et ce que nous en ferions.</p>
+  <div class="choix" role="group" aria-label="Phrases entendues au bureau"></div>
+  <div class="echange" aria-live="polite">
+    <div class="dit agent" data-gl="-1"><h3>L’agent comprend</h3><p id="compris"></p></div>
+    <div class="dit entente" data-gl="1"><h3>Avec Bonne Entente</h3><p id="mieux"></p></div>
+  </div>
+</section>
+
+<section class="offres dents" id="offres">
+  <div>
+    <h2>Trois façons de&nbsp;commencer</h2>
+    <p class="intro">On démarre petit, avec une seule équipe. Vous continuez si ça change vraiment vos journées.</p>
+    <div class="liste">
+      <button type="button" data-o="0" aria-pressed="true"><b>Le premier rendez-vous</b><span>2 jours, 2&nbsp;400&nbsp;€</span></button>
+      <button type="button" data-o="1" aria-pressed="false"><b>La médiation</b><span>4 semaines, 9&nbsp;800&nbsp;€</span></button>
+      <button type="button" data-o="2" aria-pressed="false"><b>La vie commune</b><span>À l’année, 1&nbsp;900&nbsp;€ par mois</span></button>
+    </div>
+  </div>
+  <div class="pile">
+    <article class="c0"><h3>Le premier rendez-vous</h3><p>Nous observons une équipe et ses agents au travail. Vous repartez avec les trois malentendus qui vous coûtent le plus.</p></article>
+    <article class="c1"><h3>La médiation</h3><p>Consignes, rôles, relecture&nbsp;: nous remettons tout à plat avec une équipe de douze personnes au plus.</p></article>
+    <article class="c2"><h3>La vie commune</h3><p>Une demi-journée par mois pour accueillir les nouveaux agents, ajuster les règles et désamorcer les tensions.</p></article>
+  </div>
+</section>
+
+<section class="questions dents" id="questions">
+  <h2>Ce qu’on nous demande</h2>
+  <div class="faq">
+    <details><summary>Faut-il déjà avoir des agents IA&nbsp;?</summary><p>Non. C’est même plus simple avant&nbsp;: on décide des rôles à froid, sans mauvaise habitude à défaire.</p></details>
+    <details><summary>Est-ce une formation au prompt&nbsp;?</summary><p>En partie. Bien formuler compte, mais la plupart des blocages viennent d’ailleurs&nbsp;: personne n’a dit qui décide, ni qui relit.</p></details>
+    <details><summary>Et si le problème vient de l’agent&nbsp;?</summary><p>Ça arrive. On vous le dit, on vous montre où, et on vous aide à en parler avec votre fournisseur. Nous n’en vendons aucun.</p></details>
+    <details><summary>Mes équipes ont peur d’être remplacées. Vous en parlez&nbsp;?</summary><p>Oui, dès la première heure. On ne construit rien de solide avec des gens inquiets. La direction doit venir avec des réponses.</p></details>
+    <details><summary>Que faites-vous de nos données&nbsp;?</summary><p>Nous travaillons sur vos postes et dans vos outils. Rien ne sort de chez vous.</p></details>
+  </div>
+</section>
+
+<section class="fin dents" id="contact">
+  <h2>On se parle&nbsp;?</h2>
+  <p>Trente minutes, une équipe, un malentendu à régler. Le premier échange est offert.</p>
+  <button type="button" class="cta" id="cta" aria-expanded="false" aria-controls="fictif">Réserver un échange</button>
+  <p id="fictif" hidden>Merci&nbsp;! Mais Bonne Entente n’existe pas&nbsp;: c’est un cabinet fictif, imaginé pour un exercice de design.</p>
+  <canvas id="cFin" role="img" aria-label="La main et le curseur surgissent côte à côte devant une grande étoile."></canvas>
+</section>
+</main>
+
+<footer>
+  <p class="geant etire" aria-hidden="true">Bonne Entente</p>
+  <div><p>Conseil en relations humains-agents</p><p>Projet fictif. Les offres, les prix et les situations sont inventés.</p><a href="#accueil">Revenir en haut</a></div>
+</footer>
+<script src="bestiaire.js?m13"></script>
+<script src="script.js?m13"></script>
+</body>
+</html>
